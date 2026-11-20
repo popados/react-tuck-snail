@@ -1,5 +1,5 @@
 // The one set of emotion categories used across the app: what to do with a
-// feeling. The Emotional Check sidebar, its quick buttons and the home page
+// feeling. The Emotional Tracker sidebar, its quick buttons and the home page
 // Expressions section all group by these, in this order.
 // ids are the expression ids from the calm home's mood list; color is the dot
 // (the rt-* tokens in index.css, with light and dark values).

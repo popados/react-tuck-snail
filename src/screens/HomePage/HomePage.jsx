@@ -50,9 +50,12 @@ export function HomePage() {
               Want something quieter? <Link href="/calm">Open the calm home</Link>, a softer
               check-in for sensory-sensitive days.
             </p>
-            <TuckShell />
           </div>
           <CheckIn />
+          {/* tuckshell gets its own full-width row, above the hero art. */}
+          <div className="min-w-0 md:col-span-2">
+            <TuckShell />
+          </div>
           {/* Full-width row, so the art doesn't stretch the text column and
               leave empty space under the check-in card. */}
           {/* The plate carries on the scene's sky and ground (hero-scene in

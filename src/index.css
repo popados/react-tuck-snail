@@ -52,7 +52,7 @@
   --mood-low: #56738c;
   --mood-shell: #d69a6a;
 
-  /* Response types: the color dots on the Emotional Check sidebar groups.
+  /* Response types: the color dots on the Emotional Tracker sidebar groups.
      Decorative only (the group name carries the meaning). Light here, dark below;
      the dark Permit and Direct values were lightened to match the others (about 4.5:1
      on the dark sidebar). */

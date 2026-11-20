@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { TopNav } from '@/components/TopNav'
 import { TestRouter } from '@/test/testRouter'
 
-const LABELS = ['Home', 'Emotional Check', 'Habits', 'Games', 'Grounding', 'Insights', 'Profile']
+const LABELS = ['Home', 'Emotional Tracker', 'Habits', 'Games', 'Grounding', 'Insights', 'Profile']
 
 function renderAt(path) {
   return render(
@@ -34,18 +34,18 @@ describe('TopNav', () => {
 
   it('marks the current screen', () => {
     renderAt('/calm')
-    expect(screen.getByRole('link', { name: 'Emotional Check' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'Emotional Tracker' })).toHaveAttribute(
       'aria-current',
       'page',
     )
     expect(screen.getByRole('link', { name: 'Home' })).not.toHaveAttribute('aria-current')
   })
 
-  it('links Home to the landing page, Emotional Check to /calm and Games to /games', () => {
+  it('links Home to the landing page, Emotional Tracker to /calm and Games to /games', () => {
     renderAt('/')
     expect(screen.getByRole('link', { name: 'Home' })).toHaveAttribute('href', '/')
     expect(screen.getByRole('link', { name: 'Home' })).toHaveAttribute('aria-current', 'page')
-    expect(screen.getByRole('link', { name: 'Emotional Check' })).toHaveAttribute('href', '/calm')
+    expect(screen.getByRole('link', { name: 'Emotional Tracker' })).toHaveAttribute('href', '/calm')
     expect(screen.getByRole('link', { name: 'Games' })).toHaveAttribute('href', '/games')
   })
 

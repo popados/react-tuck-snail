@@ -2,7 +2,7 @@
 const nextConfig = {
   reactStrictMode: true,
   async redirects() {
-    // Emotional Check used to live here; it is the check-in page at /calm now.
+    // The old Emotional Check address; the page (now Emotional Tracker) is at /calm.
     return [{ source: '/emotional-check', destination: '/calm', permanent: true }]
   },
 }

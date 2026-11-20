@@ -218,9 +218,9 @@ describe('CalmHomePage', () => {
     expect(document.documentElement).not.toHaveAttribute('data-theme')
   })
 
-  it('is linked from the landing page as Emotional Check', () => {
+  it('is linked from the landing page as Emotional Tracker', () => {
     renderRoute('/')
-    expect(screen.getByRole('link', { name: 'Emotional Check' })).toHaveAttribute('href', '/calm')
+    expect(screen.getByRole('link', { name: 'Emotional Tracker' })).toHaveAttribute('href', '/calm')
     const logos = screen.getAllByRole('img', { name: 'pocket@shell' }).map((img) => img.src)
     expect(logos.some((src) => src.endsWith('/logo/pocket-shell-logo.png'))).toBe(true)
     expect(logos.some((src) => src.endsWith('/logo/pocket-shell-wordmark.png'))).toBe(true)

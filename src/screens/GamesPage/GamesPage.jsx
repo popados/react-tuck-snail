@@ -1,9 +1,11 @@
 'use client'
 
+import { GameCard } from '@/features/slowsteady/GameCard'
 import { ShelfCard } from '@/features/shelf/ShelfCard'
 import { TuckShell } from '@/features/tuckshell/TuckShell'
 
-// Games: for now, the shelf of cosmetic unlocks for the web games and tuckshell.
+// Games: the web games (a thumbnail that opens into the game, right here) and
+// the shelf of cosmetic unlocks for them and tuckshell.
 export function GamesPage() {
   return (
     <div>
@@ -15,6 +17,7 @@ export function GamesPage() {
           </p>
         </div>
         <TuckShell />
+        <GameCard />
         <div className="max-w-[560px]">
           <ShelfCard />
         </div>

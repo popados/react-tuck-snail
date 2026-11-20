@@ -25,7 +25,7 @@ describe('TuckShell', () => {
     }
   })
 
-  it('leaves the Emotional Check sidebar beside the page area, not under the shell', () => {
+  it('leaves the Emotional Tracker sidebar beside the page area, not under the shell', () => {
     renderRoute('/calm')
     const shell = screen.getByRole('region', { name: 'tuckshell' })
     const sidebar = screen.getByRole('complementary', { name: 'sidebar' })

@@ -21,7 +21,7 @@ import { deviceStorage } from '@/stores/deviceStorage'
 //
 // entries and details are a per-day index of that log, for today's answer and
 // the charts: entries[day] is the day's latest answer; details[day] the exact
-// Tuck picked on the Emotional Check page (e.g. 'anxious'), if any.
+// Tuck picked on the Emotional Tracker page (e.g. 'anxious'), if any.
 // Keyed by local date, so a new day starts with nothing selected; there is no
 // streak to keep and nothing resets when a day is skipped.
 
