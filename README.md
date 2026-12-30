@@ -74,6 +74,29 @@ The stack is Next.js (App Router) with React, TanStack Query, Zustand, React Hoo
 
 The app is built on the Tuck the Snail design system: its colors (light and dark), type, spacing, six components (`src/components/`) and the ten mascot SVGs (`public/mascot/`). The home page has a working check-in that saves today's answer in your browser. The calm home (`/calm`, linked from the home page) is a quieter version in the low stimulation palette, ported from `images/Tuck Calm Home/`; both views share the same saved check-in. In the nav, Emotional Tracker opens the calm home; the Games page (`/games`) holds the shelf of cosmetic unlocks. Every page has tuckshell, a working terminal under its title: type `help` to see its commands (`checkin`, `today`, `log`, `open`, `theme`, `clear`). The Habits page (`/habits`, desktop view of `images/mockups/habit-tracking-mockup.png`) adds habits with a name, a time of day and the days they repeat, logs them day by day on a month calendar, and lists them in an expandable table where a timer can be added. The Insights page (`/insights`) looks back on your check-ins, this week and the month so far, from `images/html_mockups/pocket-shell-check-in.html`. The rest of pocket@shell (grounding, profile) isn't built yet. For which Tailwind class matches which token, see [docs/design-system/USING-IN-CODE.md](docs/design-system/USING-IN-CODE.md).
 
+## Deploy to Hostinger
+
+The repo deploys as a Node.js web app on Hostinger, straight from GitHub.
+
+1. Push this repo to GitHub, including `package-lock.json`. Hostinger picks npm from the lockfile.
+2. In hPanel, add a website, choose **Web App**, then **Connect with GitHub** and pick the repo and branch.
+3. Check the build settings Hostinger suggests:
+
+   | Setting          | Value                                     |
+   | ---------------- | ----------------------------------------- |
+   | Application type | `next`                                    |
+   | Root directory   | `/`                                       |
+   | Build script     | `build`                                   |
+   | Output directory | `.next`                                   |
+   | Node.js version  | 22 or 24 (`engines` asks for 20.19 or up) |
+
+4. Hostinger lists the keys from `.env.example` and won't deploy until each has a value or is removed. Set `NEXT_PUBLIC_APP_NAME` (for example `pocket@shell`) and `NEXT_PUBLIC_API_URL` (for example `https://jsonplaceholder.typicode.com`), or remove them to use those defaults. They are read at build time, so changing one needs a redeploy (saving does that).
+5. Deploy. Each push to the branch deploys again.
+
+Hostinger builds with `output: 'standalone'` and starts `.next/standalone/server.js` itself, so `npm start` isn't used there. The standalone server can't see `public/` or `.next/static` on its own, so `postbuild` (`scripts/copy-standalone-assets.mjs`) copies them in after every build. Leave `next.config.mjs` exporting a plain object: Hostinger merges its settings into it, and a config written as a function is dropped.
+
+The app stores everything in the visitor's browser, so there is no database or server secret to set up. After a while without visitors Hostinger stops the app, so the first visit after that is slower.
+
 ## Docs
 
 | Doc                                                                             | What's in it                                                            |

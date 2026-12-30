@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[3411,a=>{var b=a.i(7997),c=a.i(28935);a.s(["default",0,function(){return(0,b.jsx)(c.NotFoundPage,{})},"metadata",0,{title:"Page not found"}])},22630,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call NotFoundPage() from the server but NotFoundPage is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/screens/NotFoundPage/NotFoundPage.jsx","NotFoundPage");a.s(["NotFoundPage",0,b])},28935,a=>{var b=a.i(22630);a.n(b)}]})(),60117,function(a){a.n(a.i(3411))}];
+
+//# sourceMappingURL=src_08vpp0ji5elc2._.js.map

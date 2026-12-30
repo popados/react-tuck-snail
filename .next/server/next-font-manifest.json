@@ -1,0 +1,43 @@
+{
+  "app": {
+    "[project]/src/app/[slug]/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ],
+    "[project]/src/app/_not-found/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ],
+    "[project]/src/app/calm/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ],
+    "[project]/src/app/games/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ],
+    "[project]/src/app/games/slow-and-steady/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ],
+    "[project]/src/app/games/the-long-way-round/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ],
+    "[project]/src/app/habits/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ],
+    "[project]/src/app/insights/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2",
+      "static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

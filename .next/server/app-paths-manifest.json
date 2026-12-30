@@ -1,0 +1,12 @@
+{
+  "/[slug]/page": "app/[slug]/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/calm/page": "app/calm/page.js",
+  "/games/page": "app/games/page.js",
+  "/games/slow-and-steady/page": "app/games/slow-and-steady/page.js",
+  "/games/the-long-way-round/page": "app/games/the-long-way-round/page.js",
+  "/habits/page": "app/habits/page.js",
+  "/insights/page": "app/insights/page.js",
+  "/page": "app/page.js"
+}

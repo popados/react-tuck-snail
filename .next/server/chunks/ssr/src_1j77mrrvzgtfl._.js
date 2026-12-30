@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[98059,a=>{var b=a.i(7997),c=a.i(70391);a.s(["default",0,function(){return(0,b.jsx)(c.HabitsPage,{})},"metadata",0,{title:"Habits"}])},42226,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call HabitsPage() from the server but HabitsPage is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/screens/HabitsPage/HabitsPage.jsx","HabitsPage");a.s(["HabitsPage",0,b])},70391,a=>{var b=a.i(42226);a.n(b)}]})(),92206,function(a){a.n(a.i(98059))}];
+
+//# sourceMappingURL=src_1j77mrrvzgtfl._.js.map

@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/games/layout,_N_T_/games/slow-and-steady/layout,_N_T_/games/slow-and-steady/page,_N_T_/games/slow-and-steady"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/games/slow-and-steady/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/5640a6c999ab2f36f80480acd4046923d301887b57e3f3594e9bbd6cb65b8547/$/games/slow-and-steady",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/games/slow-and-steady/page"
+    },
+    "isFallback": false
+  }
+}

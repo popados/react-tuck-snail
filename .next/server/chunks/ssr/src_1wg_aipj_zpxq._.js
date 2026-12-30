@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[72355,a=>{var b=a.i(7997),c=a.i(5492);a.s(["default",0,function(){return(0,b.jsx)(c.InsightsPage,{})},"metadata",0,{title:"Insights"}])},7790,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call InsightsPage() from the server but InsightsPage is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/screens/InsightsPage/InsightsPage.jsx","InsightsPage");a.s(["InsightsPage",0,b])},5492,a=>{var b=a.i(7790);a.n(b)}]})(),33903,function(a){a.n(a.i(72355))}];
+
+//# sourceMappingURL=src_1wg_aipj_zpxq._.js.map

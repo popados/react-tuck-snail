@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[55694,a=>{var b=a.i(7997),c=a.i(43180);a.s(["default",0,function(){return(0,b.jsx)(c.GamePage,{slug:"slow-and-steady"})},"metadata",0,{title:"Slow & Steady"}])},82378,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call GamePage() from the server but GamePage is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/screens/GamePage/GamePage.jsx","GamePage");a.s(["GamePage",0,b])},43180,a=>{var b=a.i(82378);a.n(b)}]})(),30953,function(a){a.n(a.i(55694))}];
+
+//# sourceMappingURL=src_1krzuoaik6yt8._.js.map

@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[63385,a=>{var b=a.i(7997),c=a.i(67973);a.s(["default",0,function(){return(0,b.jsx)(c.CalmHomePage,{})},"metadata",0,{title:"Calm home"}])},43549,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call CalmHomePage() from the server but CalmHomePage is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/screens/CalmHomePage/CalmHomePage.jsx","CalmHomePage");a.s(["CalmHomePage",0,b])},67973,a=>{var b=a.i(43549);a.n(b)}]})(),74975,function(a){a.n(a.i(63385))}];
+
+//# sourceMappingURL=src_1zpap8g9g0fvv._.js.map

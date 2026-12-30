@@ -9,7 +9,7 @@ import { HabitsPage } from '@/screens/HabitsPage/HabitsPage'
 import { HomePage } from '@/screens/HomePage/HomePage'
 import { InsightsPage } from '@/screens/InsightsPage/InsightsPage'
 import { NotFoundPage } from '@/screens/NotFoundPage/NotFoundPage'
-import { SlowSteadyPage } from '@/screens/SlowSteadyPage/SlowSteadyPage'
+import { GamePage } from '@/screens/GamePage/GamePage'
 import { TestRouter } from '@/test/testRouter'
 
 // The same path -> screen mapping as the Next routes in src/app.
@@ -18,7 +18,8 @@ const SCREENS = {
   '/calm': CalmHomePage,
   '/emotional-check': CalmHomePage,
   '/games': GamesPage,
-  '/games/slow-and-steady': SlowSteadyPage,
+  '/games/slow-and-steady': () => <GamePage slug="slow-and-steady" />,
+  '/games/the-long-way-round': () => <GamePage slug="the-long-way-round" />,
   '/habits': HabitsPage,
   '/insights': InsightsPage,
 }

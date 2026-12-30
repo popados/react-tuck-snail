@@ -1,0 +1,12 @@
+{
+  "/[slug]/page": "/[slug]",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/calm/page": "/calm",
+  "/games/page": "/games",
+  "/games/slow-and-steady/page": "/games/slow-and-steady",
+  "/games/the-long-way-round/page": "/games/the-long-way-round",
+  "/habits/page": "/habits",
+  "/insights/page": "/insights",
+  "/page": "/"
+}

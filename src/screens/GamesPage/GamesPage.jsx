@@ -1,6 +1,7 @@
 'use client'
 
-import { GameCard } from '@/features/slowsteady/GameCard'
+import { GAMES } from '@/games'
+import { GameCard } from '@/games/engine/GameCard'
 import { ShelfCard } from '@/features/shelf/ShelfCard'
 import { TuckShell } from '@/features/tuckshell/TuckShell'
 
@@ -17,7 +18,9 @@ export function GamesPage() {
           </p>
         </div>
         <TuckShell />
-        <GameCard />
+        {GAMES.map((game) => (
+          <GameCard key={game.slug} game={game} />
+        ))}
         <div className="max-w-[560px]">
           <ShelfCard />
         </div>

@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/games/layout,_N_T_/games/the-long-way-round/layout,_N_T_/games/the-long-way-round/page,_N_T_/games/the-long-way-round"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/games/the-long-way-round/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/764afd03bc2b3066e2c2ce8a7160af4a0d047e27a7aba2b67a471dbc8f48de51/$/games/the-long-way-round",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/games/the-long-way-round/page"
+    },
+    "isFallback": false
+  }
+}

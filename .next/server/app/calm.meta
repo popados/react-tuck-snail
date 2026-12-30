@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/calm/layout,_N_T_/calm/page,_N_T_/calm"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/calm/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/a37a0eb3460c6825c87c15c989aa353b66fb30377fa2fd30db48d75fc5e5f20a/$/calm",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/calm/page"
+    },
+    "isFallback": false
+  }
+}

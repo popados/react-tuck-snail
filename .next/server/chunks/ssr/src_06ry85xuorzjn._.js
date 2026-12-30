@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[73348,a=>{var b=a.i(7997),c=a.i(6028);a.s(["default",0,function(){return(0,b.jsx)(c.HomePage,{})}])},4999,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call HomePage() from the server but HomePage is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/screens/HomePage/HomePage.jsx","HomePage");a.s(["HomePage",0,b])},6028,a=>{var b=a.i(4999);a.n(b)}]})(),23475,function(a){a.n(a.i(73348))}];
+
+//# sourceMappingURL=src_06ry85xuorzjn._.js.map

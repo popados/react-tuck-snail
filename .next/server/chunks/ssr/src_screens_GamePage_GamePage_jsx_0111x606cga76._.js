@@ -1,0 +1,3 @@
+module.exports=[76553,a=>{"use strict";var b=a.i(87924),c=a.i(38246),d=a.i(70693),e=a.i(50939);a.s(["GamePage",0,function({slug:a}){let f=(0,d.U)(a);return(0,b.jsx)("div",{children:(0,b.jsxs)("main",{className:"mx-auto flex max-w-page flex-col gap-24 px-16 pt-24 pb-48 min-[821px]:px-32",children:[(0,b.jsxs)("div",{className:"flex flex-col gap-6",children:[(0,b.jsx)(c.default,{href:"/games",className:"inline-flex min-h-[44px] items-center self-start text-note",children:"← back to games"}),(0,b.jsx)("h1",{className:"m-0 text-heading min-[821px]:text-title",children:f.title}),(0,b.jsx)("p",{className:"m-0 text-note text-ink-muted",children:f.page})]}),(0,b.jsx)(e.f,{game:f})]})})}])}];
+
+//# sourceMappingURL=src_screens_GamePage_GamePage_jsx_0111x606cga76._.js.map
