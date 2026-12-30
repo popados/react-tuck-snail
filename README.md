@@ -82,18 +82,20 @@ The repo deploys as a Node.js web app on Hostinger, straight from GitHub.
 2. In hPanel, add a website, choose **Web App**, then **Connect with GitHub** and pick the repo and branch.
 3. Check the build settings Hostinger suggests:
 
-   | Setting          | Value                                     |
-   | ---------------- | ----------------------------------------- |
-   | Application type | `next`                                    |
-   | Root directory   | `/`                                       |
-   | Build script     | `build`                                   |
-   | Output directory | `.next`                                   |
-   | Node.js version  | 22 or 24 (`engines` asks for 20.19 or up) |
+   | Setting          | Value                      |
+   | ---------------- | -------------------------- |
+   | Application type | `next`                     |
+   | Root directory   | `/`                        |
+   | Build script     | `build`                    |
+   | Output directory | `.next`                    |
+   | Node.js version  | 22 (`engines` pins `22.x`) |
 
 4. Hostinger lists the keys from `.env.example` and won't deploy until each has a value or is removed. Set `NEXT_PUBLIC_APP_NAME` (for example `pocket@shell`) and `NEXT_PUBLIC_API_URL` (for example `https://jsonplaceholder.typicode.com`), or remove them to use those defaults. They are read at build time, so changing one needs a redeploy (saving does that).
 5. Deploy. Each push to the branch deploys again.
 
 Hostinger builds with `output: 'standalone'` and starts `.next/standalone/server.js` itself, so `npm start` isn't used there. The standalone server can't see `public/` or `.next/static` on its own, so `postbuild` (`scripts/copy-standalone-assets.mjs`) copies them in after every build. Leave `next.config.mjs` exporting a plain object: Hostinger merges its settings into it, and a config written as a function is dropped.
+
+Hostinger's build box blocks local network connections, and by default Turbopack runs PostCSS (which Tailwind needs) in child processes that connect back to it over `127.0.0.1`. The build then stops with "Node.js worker processes could not connect to Turbopack". `next.config.mjs` sets `experimental.turbopackPluginRuntimeStrategy: 'workerThreads'` to run them as threads instead. Next only honors that below Node 24.13.1 and quietly goes back to child processes on newer versions, so keep the app on Node 22 there. Locally, on a newer Node, the build prints a warning about this and works as before.
 
 The app stores everything in the visitor's browser, so there is no database or server secret to set up. After a while without visitors Hostinger stops the app, so the first visit after that is slower.
 
